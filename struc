@@ -1,0 +1,19 @@
+smart_classroom_manager/
+├── Makefile
+├── include/
+│   └── common.h
+├── src/
+│   ├── main.c
+│   ├── shared_data.c / .h
+│   ├── resource_manager.c / .h
+│   ├── conflict_resolver.c / .h
+│   ├── logger.c / .h
+│   ├── signal_handler.c / .h
+│   ├── reporting.c / .h
+│   └── ui.c / .h
+├── obj/          (created by make)
+├── bin/
+│   └── scrm      (executable)
+└── data/
+    ├── resource_log.txt
+    └── report.txt
